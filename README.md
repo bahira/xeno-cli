@@ -1,7 +1,7 @@
-# XENO
+# XENO CLI
 
-**Lossless compression that beats the lossy ones.** Bit-exact everywhere:
-`memcmp == 0` or it is not claimed.
+Command-line front-end for the XENO lossless codec: six specialised modes, an
+entropy auto-router, and bit-exact round-trips. `memcmp == 0` or it is not claimed.
 
 The engine: a Subbotin range coder, six specialized modes (text, int32/f32
 arithmetic with the phi bijection, RGB MED, LZP+BWT+MTF, 8-lane tANS, SIMD v7),
